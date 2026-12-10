@@ -1,0 +1,590 @@
+
+/* GENERAL */
+
+*{
+  font-family:cursive;
+  padding: 0;
+  margin: 0;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  background-color: #FFF5E6;
+  margin: 0 6%;
+  
+  border-radius: 15px;
+  isolation: isolate;
+  position: relative;
+}
+
+/* HEADER */
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 35px;
+  border: 2px solid #A65E25;
+  background-color: #2B1710;
+  border-radius: 12px;
+  
+}
+
+.Intro-icon{
+  display: flex;
+  align-items: center;
+  color: #FFB347;
+}
+
+.Intro-icon>img{
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  border: 3px solid #db1e05;
+}
+
+.Intro-icon>h1{
+  font-size: 50px;
+  color: #FFB347;
+}
+
+nav{
+  display: flex;
+  margin-left: 55%;
+  gap: 30px;
+}
+
+nav>a{
+  font-size: 25px;
+  padding: 15px;
+  color: #FFF0D9;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+nav>a:hover{
+  color: #f6ff00;
+  border-bottom: 4px solid #ff6702;
+}
+
+.Order-Online{
+  margin-left: auto;
+}
+
+.Order-Online>a{
+  background-color: #E63920;
+  color: white;
+  text-decoration: none;
+  padding: 15px 25px;
+  border-radius: 50px;
+  border: 2px solid #FFB347;
+}
+
+/* BACKGROUND WATERMARK */
+
+body::before{
+  content: "Foodella";
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 500px;
+  font-weight: bold;
+  color: rgba(207, 57, 3, 0.12);
+  z-index: 0;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+header{
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.Intro-Section,
+.Menu.Section,
+.About-Section,
+.Contact-Section{
+  position: relative;
+  z-index: 1;
+}
+
+/* INTRO SECTION */
+
+.Intro-Section{
+  display: flex;
+  border: 3px solid #D9A441;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 80px;
+  padding: 40px;
+  gap: 20px;
+  height: 40vh;
+  background-color: #f6e5cc;
+  box-shadow: 5px 5px 5px 5px rgb(205, 13, 13);
+  border-radius: 10px;
+  
+}
+
+.Intro-Text{
+  border: 3px solid #D9A441;
+  padding: 30px;
+  background-color: #FFF8EF;
+  background-image: url("back.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  width: 55%;
+  box-sizing: border-box;
+}
+
+.Intro-Text>h2{
+  font-size: 20px;
+  color: #D62828;
+  padding: 10px 0;
+}
+
+.Intro-Text>h1{
+  color: #3B1F16;
+  font-size: 45px;
+}
+
+.Intro-Text>h2::after{
+  content: "";
+  height: 2px;
+  width: 60px;
+  background-color: rgb(226, 4, 4);
+  display: inline-block;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+#Flavour{
+  color: rgba(255, 0, 0, 0.709);
+  text-decoration:none;
+}
+
+.Intro-Text>p{
+  font-size: 20px;
+  padding: 5px 0;
+  color: #795548;
+}
+
+.Intro-Text>a{
+  color: #FFFFFF;
+  text-decoration: none;
+  background-color: #D62828;
+  padding: 5px;
+  border-radius: 50px;
+}
+
+.Intro-image{
+  margin-left: auto;
+  margin-right: -8.5%;
+  margin-bottom: 5%;
+  width: 50%;
+  height: 300px;
+}
+
+.Intro-image>img{
+  width: 80%;
+  height: 150%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* MENU SECTION */
+
+.Menu.Section{
+  text-align: center;
+  margin-top: 30px;
+  padding: 40px 20px;
+}
+
+.Menu.Section>h1{
+  font-size: 40px;
+  color: #3B1F16;
+  margin-bottom: 25px;
+}
+
+.Menu.Section nav{
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.Menu.Section nav a{
+  color: #e10925;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background-color: #FFF0D9;
+  border: 2px solid #D9A441;
+  transition: 0.3s;
+}
+
+.Menu.Section nav a:hover{
+  background-color: #D62828;
+  color: white;
+}
+
+/* RECIPE CARDS */
+
+.Recipe.Page{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.Recipe.Page>div{
+  background-color: #FFF8EF;
+  border: 2px solid #D9A441;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 5px 12px rgba(43, 23, 16, 0.15);
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.Recipe.Page>div:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(43, 23, 16, 0.25);
+  border-color: #D62828;
+}
+
+.Recipe.Page img{
+  width: 70%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: 0.4s;
+}
+
+.Recipe.Page>div:hover img{
+  opacity: 0.7;
+  transition: 0.4s;
+}
+
+.Recipe.Page h2{
+  color: #3B1F16;
+  margin: 15px 0 8px;
+}
+
+.Recipe.Page p{
+  color: #795548;
+  margin-bottom: 15px;
+}
+
+.Recipe.Page button{
+  background-color: #D62828;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.Recipe.Page button:hover{
+  background-color: #A51D1D;
+  transform: scale(1.06);
+}
+
+/* ABOUT SECTION */
+
+.About-Section{
+  padding: 60px 30px;
+  margin-top: 40px;
+  background-color: #FFF0D9;
+  border-top: 3px solid #D9A441;
+  text-align: center;
+}
+
+.About-Section>h1{
+  font-size: 40px;
+  color: #3B1F16;
+}
+
+.About-Subtitle{
+  color: #795548;
+  font-size: 18px;
+  margin: 10px 0 35px;
+}
+
+.About-Container{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  text-align: left;
+}
+
+.About-Image{
+  width: 45%;
+}
+
+.About-Image img{
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid #D9A441;
+}
+
+.About-Text{
+  width: 55%;
+  padding: 25px;
+  background-color: #FFF8EF;
+  border: 2px solid #D9A441;
+  border-radius: 15px;
+}
+
+.About-Text h2{
+  color: #D62828;
+  margin-bottom: 15px;
+}
+
+.About-Text p{
+  color: #795548;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.About-Text h3{
+  color: #D62828;
+}
+
+/* ABOUT SERVICES */
+
+.Services{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 25px;
+}
+
+.Services>div{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.Services img{
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.Services p{
+  color: #795548;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* CONTACT SECTION */
+
+.Contact-Section{
+  padding: 60px 30px;
+  margin-top: 50px;
+  background-color: #FFF0D9;
+  text-align: center;
+  border-top: 3px solid #D9A441;
+}
+
+.Contact-Section>h1{
+  font-size: 40px;
+  color: #3B1F16;
+}
+
+.Contact-Subtitle{
+  color: #795548;
+  font-size: 18px;
+  margin: 10px 0 35px;
+}
+
+.Contact-Container{
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+  gap: 20px;
+  text-align: left;
+}
+
+.Contact-Info{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 60%;
+}
+
+.Contact-Info>div{
+  background-color: #FFF8EF;
+  padding: 25px;
+  border: 2px solid #D9A441;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.Contact-Info>div:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(43,23,16,0.15);
+}
+
+.Contact-Info h2{
+  color: #D62828;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.Contact-Info p{
+  color: #795548;
+  font-size: 18px;
+}
+
+/* CONTACT FORM */
+
+.Contact-Message{
+  width: 40%;
+  padding: 30px;
+  background-color: #2B1710;
+  color: #FFF0D9;
+  border-radius: 15px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.Contact-Message h2{
+  color: #FFB347;
+  font-size: 27px;
+}
+
+.Contact-Message p{
+  line-height: 5;
+}
+
+.Contact-Message button{
+  background-color: #D62828;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.Contact-Message button:hover{
+  background-color: #A51D1D;
+}
+
+.Contact-Message a:hover{
+  background-color: #FF9F1C;
+  color: #2B1710;
+}
+
+.Contact-Message form{
+  display: flex;
+  flex-direction: column !important;
+  align-items: stretch;
+  width: 100%;
+  gap: 12px;
+}
+
+.Contact-Message label{
+  display: block;
+  width: 100%;
+}
+
+.Contact-Message input,
+.Contact-Message textarea{
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #E6E6E6;
+  color: #2B1710;
+  border: 1px solid #BDBDBD;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+/* SOCIAL MEDIA */
+
+.Social-Media{
+  background-color: #FFF8EF;
+  padding: 25px;
+  border: 2px solid #D9A441;
+  border-radius: 15px;
+}
+
+.Social-Media h2{
+  color: #D62828;
+  margin-bottom: 15px;
+}
+
+.Social-Media a{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #3B1F16;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 12px 0;
+}
+
+.Social-Media img{
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+
+/* Scroll Position */
+#menu,
+#about,
+#contact{
+  scroll-margin-top: 120px;
+}
+
+
+/* FOOTER */
+
+.Footer{
+  background-color: #2B1710;
+  color: #FFF0D9;
+  text-align: center;
+  padding: 20px;
+  border-top: 3px solid #D9A441;
+}
+
+.Footer p{
+  font-size: 20px;
+  margin: 5px 0;
+  font-family: Arial, sans-serif;
+}
+
+.Intro-Text .Explore-Button{
+  display: inline-block;
+  background-color: #D62828;
+  color: white;
+  padding: 10px 20px;
+  font-size: 20px;
+  border-radius: 15px;
+  text-decoration: none;
+}
