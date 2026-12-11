@@ -588,3 +588,99 @@ header{
   border-radius: 15px;
   text-decoration: none;
 }
+
+@media(max-width:650px){
+
+  body{
+    margin: 0 2%;
+  }
+
+  header{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav>a{
+    font-size: 20px;
+    padding: 8px;
+  }
+
+  .Intro-Section{
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+  .Intro-Text{
+    width: 100%;
+  }
+
+  .Intro-image{
+    width: 100%;
+    height: 220px;
+    margin: 0;
+  }
+
+  .Intro-image>img{
+    width: 100%;
+    height: 100%;
+  }
+
+  .Recipe.Page{
+    grid-template-columns: 1fr;
+  }
+
+  body::before{
+    font-size: 80px;
+  }
+
+  .Menu.Section nav{
+    gap: 10px;
+  }
+
+  .Menu.Section nav a{
+    font-size: 16px;
+    padding: 8px 12px;
+  }
+
+  .Recipe.Page img{
+    height: 220px;
+  }
+
+  .Menu.Section>h1{
+    font-size: 32px;
+  }
+
+  .Contact-Container{
+    flex-direction: column;
+  }
+
+  .Contact-Info{
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .Contact-Message{
+    width: auto;
+  }
+
+  .About-Container{
+    flex-direction: column;
+  }
+
+  .About-Image,
+  .About-Text{
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .About-Image img{
+    height: 250px;
+  }
+
+}
